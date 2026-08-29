@@ -186,35 +186,12 @@ A student-focused platform for managing:
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=malavikasanthikrishna06-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malavikasanthikrishna06-coder&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
-# 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=malavikasanthikrishna06-coder&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
-# 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=malavikasanthikrishna06-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
-
-</div>
 
 ---
 
