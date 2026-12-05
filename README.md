@@ -3,7 +3,7 @@
 \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:151515&height=220&section=header&text=MALAVIKA%20S.&fontSize=65&fontColor=D7FF64&fontAlignY=40&desc=AI%20PRODUCT%20BUILDER%20%20%2F%2F%20ENGINEERING%20STUDENT&descSize=14&descColor=FFFFFF&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:050505,100:151515\&height=220\&section=header\&text=MALAVIKA%20S.\&fontSize=65\&fontColor=D7FF64\&fontAlignY=40\&desc=AI%20PRODUCT%20BUILDER%20%20%2F%2F%20ENGINEERING%20STUDENT\&descSize=14\&descColor=FFFFFF\&descAlignY=65)" width="100%" />
 
 \<br/>
-
+ 
 \<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=15&duration=3000&pause=1000&color=D7FF64&center=true&vCenter=true&width=650&lines=IDEAS+INTO+INTELLIGENT+PRODUCTS.;EXPERIMENT.+BUILD.+ITERATE.;ENGINEERING+WHAT+DOESN](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=500\&size=15\&duration=3000\&pause=1000\&color=D7FF64\&center=true\&vCenter=true\&width=650\&lines=IDEAS+INTO+INTELLIGENT+PRODUCTS.;EXPERIMENT.+BUILD.+ITERATE.;ENGINEERING+WHAT+DOESN)'T+EXIST+YET." />
 
 \<br/>\<br/>
