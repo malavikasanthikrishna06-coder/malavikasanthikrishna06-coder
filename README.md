@@ -1,88 +1,247 @@
-# Malavika S.
-### AI Product Builder · Engineering Student
+```html
+<div align="center">
 
-*Turning ideas into useful technology.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101827,50:172D4D,100:101827&text=MALAVIKA%20S.&fontSize=58&fontColor=EAF2FF&fontAlignY=42&desc=AI%20PRODUCT%20BUILDER%20%20%2F%2F%20ENGINEERING%20INTELLIGENCE&descSize=13&descColor=8DBBFF&descAlignY=68" />
+
+<br/>
+
+**BUILDING AT THE INTERSECTION OF AI, SOFTWARE & IDEAS**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malavikasanthikrishna06-coder)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&logo=linkedin&logoColor=8DBBFF)](https://www.linkedin.com/in/malavika-santhi-krishna-8b8343340/)
+
+</div>
 
 ---
 
-I explore the intersection of **artificial intelligence, software and product development**.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I enjoy experimenting with ideas, building practical applications and learning through the process of making things work.
+### 01 / THE BUILDER
 
-### WHAT I EXPLORE
+I'm an AI & Machine Learning engineering student fascinated by the process of turning ideas into intelligent, usable products.
 
-| Area | Focus |
-|---|---|
-| AI & ML | Intelligent applications, deep learning |
-| Computer Vision | Detection, tracking, gesture recognition |
-| Generative AI | LLM applications, AI assistants |
-| Software | Python, web applications, databases |
-| Robotics | ROS2, UAVs, AMRs, IoT |
-| Product Building | Ideas, interfaces, implementation |
+My interests move across computer vision, generative AI, software engineering and robotics.
 
-### SELECTED WORK
+I don't want to just study technology. I want to experiment with it, connect different disciplines and build things that solve real problems.
 
-**01 — Airport Runway Analytics**  
-Aircraft detection, tracking and runway occupancy analysis.  
+</td>
+<td width="42%" valign="top">
+
+### 02 / QUICK PROFILE
+
+```yaml
+name: Malavika S.
+role: AI Product Builder
+degree: B.Tech AI & ML
+graduation: 2028
+
+focus:
+  - Artificial Intelligence
+  - Computer Vision
+  - Generative AI
+  - Product Development
+
+approach: Learn by building
+```
+
+</td>
+</tr>
+</table>
+
+## 03 / SELECTED PROJECTS
+
+<sub>EXPERIMENTS, APPLICATIONS & ENGINEERING BUILDS</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. AIRPORT RUNWAY ANALYTICS
+
+**Computer Vision · Object Tracking**
+
+An aviation-focused vision system exploring aircraft detection, tracking and runway occupancy analytics.
+
 `YOLOv8` `ByteTrack` `OpenCV` `Streamlit`
 
-**02 — OutfitIQ**  
-An AI wardrobe assistant for organizing clothes and exploring outfits.  
+</td>
+<td width="50%" valign="top">
+
+### 02. OUTFITIQ
+
+**Generative AI · Fashion Technology**
+
+An AI wardrobe assistant concept for digital closet management, clothing analysis and outfit planning.
+
 `Python` `Streamlit` `Gemini` `SQLite`
 
-**03 — AirScreen AI**  
-A hand-gesture interaction experiment using computer vision.  
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. AIRSCREEN AI
+
+**Gesture Recognition · Human Computer Interaction**
+
+A hand-gesture recognition experiment for touch-free interaction using hand landmarks.
+
 `MediaPipe` `Python` `OpenCV`
 
-**04 — CampusOS**  
-A student-focused application for academic organization and attendance prediction.  
+</td>
+<td width="50%" valign="top">
+
+### 04. CAMPUSOS
+
+**EdTech · Student Intelligence**
+
+A student-life application with academic organization tools and attendance prediction.
+
 `Python` `Streamlit` `SQLite`
 
-**05 — MNIST Digit Recognition**  
-A convolutional neural network for handwritten digit classification, achieving 98.50% final accuracy.  
-`PyTorch` `CNN`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**06 — ShopSphere**  
-A full-stack e-commerce application.  
+### 05. MNIST DIGIT RECOGNITION
+
+**Deep Learning · Neural Networks**
+
+A CNN-based handwritten digit classifier with 98.50% final test accuracy.
+
+`PyTorch` `CNN` `Python`
+
+</td>
+<td width="50%" valign="top">
+
+### 06. SHOPSPHERE
+
+**Full Stack · E-commerce**
+
+A Django-based e-commerce application exploring product and shopping workflows.
+
 `Django` `Python` `SQLite`
 
-[Explore all my repositories →](https://github.com/malavikasanthikrishna06-coder?tab=repositories)
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[ **EXPLORE ALL PROJECTS →** ](https://github.com/malavikasanthikrishna06-coder?tab=repositories)
+
+</div>
 
 ---
 
-### TOOLS I WORK WITH
+## 04 / TECHNOLOGY MATRIX
 
-**Languages**  
-Python · JavaScript · HTML · CSS · SQL
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**AI & Data**  
-PyTorch · Scikit-learn · OpenCV · YOLO · MediaPipe · Pandas · NumPy
+**LANGUAGES**
 
-**Development**  
-Flask · Django · FastAPI · Streamlit · Gradio · SQLite
+![Python](https://img.shields.io/badge/Python-172D4D?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-172D4D?style=flat-square&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-172D4D?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-172D4D?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-172D4D?style=flat-square&logo=sqlite&logoColor=white)
 
-**Other**  
-ROS2 · Git · GitHub · IoT · Prompt Engineering
+</td>
+<td width="33%" valign="top">
+
+**AI / DATA**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-172D4D?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-172D4D?style=flat-square&logo=opencv&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-172D4D?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-172D4D?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-172D4D?style=flat-square&logo=numpy&logoColor=white)
+
+</td>
+<td width="33%" valign="top">
+
+**BUILD / TOOLS**
+
+![Flask](https://img.shields.io/badge/Flask-172D4D?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-172D4D?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-172D4D?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-172D4D?style=flat-square&logo=git&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS2-172D4D?style=flat-square&logo=ros&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<sub>ALSO EXPLORING: YOLO · MediaPipe · Gradio · IoT · UAV / AMR · Prompt Engineering</sub>
 
 ---
 
-### CURRENTLY
+## 05 / GITHUB ANALYTICS
 
-- Exploring Generative AI and LLM engineering
-- Building practical AI-powered applications
-- Improving software engineering and problem-solving skills
-- Experimenting with new product ideas
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=malavikasanthikrishna06-coder&show_icons=true&hide_border=true&bg_color=101827&title_color=8DBBFF&icon_color=8DBBFF&text_color=EAF2FF&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malavikasanthikrishna06-coder&layout=compact&hide_border=true&bg_color=101827&title_color=8DBBFF&text_color=EAF2FF" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=malavikasanthikrishna06-coder&hide_border=true&background=101827&ring=8DBBFF&fire=8DBBFF&currStreakLabel=8DBBFF&sideLabels=EAF2FF&dates=8795AA" />
+
+</div>
 
 ---
 
-### FIND ME
+## 06 / ACTIVE DEVELOPMENT
 
-[GitHub](https://github.com/malavikasanthikrishna06-coder) · [LinkedIn](https://www.linkedin.com/in/malavika-santhi-krishna-8b8343340/)
+<table>
+<tr>
+<td width="33%" align="center">
+
+**LEARNING**
+
+Generative AI  
+LLM Engineering  
+Advanced ML
+
+</td>
+<td width="33%" align="center">
+
+**BUILDING**
+
+AI Applications  
+Computer Vision  
+Product Concepts
+
+</td>
+<td width="33%" align="center">
+
+**IMPROVING**
+
+Problem Solving  
+Software Design  
+Engineering Skills
+
+</td>
+</tr>
+</table>
 
 ---
 
-<p align="center">
-  <i>Curiosity → Experiments → Ideas → Products</i>
-  <br/>
-  <sub>Always learning. Always building.</sub>
-</p>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&color=0:101827,100:172D4D&section=footer&text=IDEAS%20ARE%20ONLY%20THE%20BEGINNING.&fontSize=22&fontColor=EAF2FF" />
+
+**DESIGN THE IDEA. ENGINEER THE POSSIBILITY. BUILD THE PRODUCT.**
+
+<sub>Thanks for visiting my corner of GitHub.</sub>
+
+</div>
+```
