@@ -36,16 +36,18 @@ I don't want to just study technology. I want to experiment with it, connect dif
 ```yaml
 name: Malavika S.
 role: AI Product Builder
-degree: B.Tech AI & ML
+education: B.Tech in AI & ML
 graduation: 2028
 
-focus:
+interests:
   - Artificial Intelligence
   - Computer Vision
   - Generative AI
+  - Robotics
   - Product Development
 
-approach: Learn by building
+philosophy: "Learn by building."
+status: "Always exploring."
 ```
 
 </td>
