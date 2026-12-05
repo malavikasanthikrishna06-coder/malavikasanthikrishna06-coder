@@ -1,249 +1,256 @@
-```html
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101827,50:172D4D,100:101827&text=MALAVIKA%20S.&fontSize=58&fontColor=EAF2FF&fontAlignY=42&desc=AI%20PRODUCT%20BUILDER%20%20%2F%2F%20ENGINEERING%20INTELLIGENCE&descSize=13&descColor=8DBBFF&descAlignY=68" />
+\# 👋 Hey, I'm Malavika S
 
-<br/>
+\### AI & Machine Learning Engineer | Computer Vision | Python | Building Intelligent Systems
 
-**BUILDING AT THE INTERSECTION OF AI, SOFTWARE & IDEAS**
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7F3ACE&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Student;Computer+Vision+Enthusiast;Python+Developer;Building+Real-World+AI+Projects;Always+Learning+%26+Creating](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=7F3ACE\&center=true\&vCenter=true\&width=700\&lines=AI+%26+Machine+Learning+Student;Computer+Vision+Enthusiast;Python+Developer;Building+Real-World+AI+Projects;Always+Learning+%26+Creating)" />
 
-<br/>
+\<br>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malavikasanthikrishna06-coder)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&logo=linkedin&logoColor=8DBBFF)](https://www.linkedin.com/in/malavika-santhi-krishna-8b8343340/)
+\<a href="[https://github.com/malavikasanthikrishna06-coder](https://github.com/malavikasanthikrishna06-coder)">
+\<img src="[https://img.shields.io/github/followers/malavikasanthikrishna06-coder?label=Followers&style=for-the-badge](https://img.shields.io/github/followers/malavikasanthikrishna06-coder?label=Followers\&style=for-the-badge)" />
+\</a>
+\<a href="[https://github.com/malavikasanthikrishna06-coder](https://github.com/malavikasanthikrishna06-coder)">
+\<img src="[https://img.shields.io/github/stars/malavikasanthikrishna06-coder?label=Stars&style=for-the-badge](https://img.shields.io/github/stars/malavikasanthikrishna06-coder?label=Stars\&style=for-the-badge)" />
+\</a>
 
-</div>
+\</div>
 
----
+\---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+\## 🧑‍💻 About Me
 
-### 01 / THE BUILDER
+I'm a \*\*3rd-year AI & Machine Learning engineering student\*\* passionate about transforming ideas into practical intelligent applications.
 
-I'm an AI & Machine Learning engineering student fascinated by the process of turning ideas into intelligent, usable products.
+My main interests are:
 
-My interests move across computer vision, generative AI, software engineering and robotics.
+\* 🤖 Artificial Intelligence & Machine Learning
+\* 👁️ Computer Vision
+\* 🧠 Deep Learning
+\* 🐍 Python Development
+\* 🌐 Web Application Development
+\* 📊 Data Analytics
+\* ⚡ Generative AI & LLMs
+\* 🤖 Robotics & Intelligent Systems
 
-I don't want to just study technology. I want to experiment with it, connect different disciplines and build things that solve real problems.
+I enjoy learning by \*\*building projects that solve real-world problems\*\* rather than just studying theory.
 
-</td>
-<td width="42%" valign="top">
+\---
 
-### 02 / QUICK PROFILE
+\## 🚀 What I'm Currently Working On
 
-```yaml
-name: Malavika S.
-role: AI Product Builder
-education: B.Tech in AI & ML
-graduation: 2028
+\* 🔭 Building AI/ML and Computer Vision projects
+\* 👁️ Exploring advanced object detection and tracking
+\* 🤖 Learning Generative AI and LLM applications
+\* 🌐 Developing full-stack applications with Python
+\* 📚 Strengthening Data Structures & Algorithms
+\* ☁️ Exploring cloud and MLOps concepts
+\* 💡 Turning project ideas into deployable applications
 
-interests:
-  - Artificial Intelligence
-  - Computer Vision
-  - Generative AI
-  - Robotics
-  - Product Development
+\---
 
-philosophy: "Learn by building."
-status: "Always exploring."
-```
+\# 🛠️ Tech Stack
 
-</td>
-</tr>
-</table>
+\### 👩‍💻 Languages
 
-## 03 / SELECTED PROJECTS
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,sql](https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,sql)" />
+\</p>
 
-<sub>EXPERIMENTS, APPLICATIONS & ENGINEERING BUILDS</sub>
+\### 🤖 AI / Machine Learning
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<p>
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" />
+\</p>
 
-### 01. AIRPORT RUNWAY ANALYTICS
+\*\*Libraries & Frameworks\*\*
 
-**Computer Vision · Object Tracking**
+\`Scikit-Learn\` • \`NumPy\` • \`Pandas\` • \`Matplotlib\` • \`MediaPipe\` • \`Ultralytics YOLO\` • \`PyTorch\`
 
-An aviation-focused vision system exploring aircraft detection, tracking and runway occupancy analytics.
+\### 🌐 Web Development
 
-`YOLOv8` `ByteTrack` `OpenCV` `Streamlit`
+\<p>
+\<img src="[https://skillicons.dev/icons?i=django,flask,streamlit](https://skillicons.dev/icons?i=django,flask,streamlit)" />
+\</p>
 
-</td>
-<td width="50%" valign="top">
+\### 🗄️ Databases
 
-### 02. OUTFITIQ
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" />
+\</p>
 
-**Generative AI · Fashion Technology**
+\### 🔧 Tools
 
-An AI wardrobe assistant concept for digital closet management, clothing analysis and outfit planning.
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,arduino](https://skillicons.dev/icons?i=git,github,vscode,linux,arduino)" />
+\</p>
 
-`Python` `Streamlit` `Gemini` `SQLite`
+\---
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\# 🌟 Featured Projects
 
-### 03. AIRSCREEN AI
+\## ✈️ Airport Runway Analytics System
 
-**Gesture Recognition · Human Computer Interaction**
+\*\*Real-time Computer Vision based runway monitoring system\*\*
 
-A hand-gesture recognition experiment for touch-free interaction using hand landmarks.
+\*\*Tech:\*\* \`YOLOv8\` \`ByteTrack\` \`OpenCV\` \`Streamlit\`
 
-`MediaPipe` `Python` `OpenCV`
+\* ✈️ Aircraft detection
+\* 🎯 Multi-object tracking
+\* 📊 Runway occupancy analytics
+\* ⚡ Real-time video processing
+\* 📈 Streamlit-based dashboard
 
-</td>
-<td width="50%" valign="top">
+\---
 
-### 04. CAMPUSOS
+\## ✋ AirScreen AI
 
-**EdTech · Student Intelligence**
+\*\*Gesture-controlled virtual music interface\*\*
 
-A student-life application with academic organization tools and attendance prediction.
+\*\*Tech:\*\* \`Python\` \`OpenCV\` \`MediaPipe\` \`Machine Learning\`
 
-`Python` `Streamlit` `SQLite`
+Control music through hand gestures without physically touching the interface.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\*\*Recognized gestures include:\*\*
 
-### 05. MNIST DIGIT RECOGNITION
+\`Wave\` • \`Pinch\` • \`Fist\` • \`Palm\` • \`Point\`
 
-**Deep Learning · Neural Networks**
+\---
 
-A CNN-based handwritten digit classifier with 98.50% final test accuracy.
+\## 🛒 ShopSphere
 
-`PyTorch` `CNN` `Python`
+\*\*Django-based E-Commerce Platform\*\*
 
-</td>
-<td width="50%" valign="top">
+\*\*Tech:\*\* \`Python\` \`Django\` \`SQLite\` \`HTML\` \`CSS\` \`JavaScript\`
 
-### 06. SHOPSPHERE
+Features include:
 
-**Full Stack · E-commerce**
+\* 🔐 User authentication
+\* 🛍️ Product management
+\* 🛒 Shopping cart
+\* ⭐ Product reviews
+\* 📱 Responsive interface
 
-A Django-based e-commerce application exploring product and shopping workflows.
+\---
 
-`Django` `Python` `SQLite`
+\## 🪪 Student ID Card Detection
 
-</td>
-</tr>
-</table>
+\*\*Computer Vision based ID-card detection system\*\*
 
-<div align="center">
+\*\*Tech:\*\* \`YOLOv8\` \`Roboflow\` \`Python\`
 
-[ **EXPLORE ALL PROJECTS →** ](https://github.com/malavikasanthikrishna06-coder?tab=repositories)
+Built using a custom dataset for real-time object detection.
 
-</div>
+\---
 
----
+\## 🔢 MNIST Handwritten Digit Recognition
 
-## 04 / TECHNOLOGY MATRIX
+\*\*Deep Learning image classification project\*\*
 
-<table>
-<tr>
-<td width="33%" valign="top">
+\*\*Tech:\*\* \`PyTorch\` \`CNN\` \`NumPy\`
 
-**LANGUAGES**
+A Convolutional Neural Network trained to recognize handwritten digits.
 
-![Python](https://img.shields.io/badge/Python-172D4D?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-172D4D?style=flat-square&logo=javascript&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-172D4D?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-172D4D?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-172D4D?style=flat-square&logo=sqlite&logoColor=white)
+\*\*Best test accuracy:\*\* \`99%+\`
 
-</td>
-<td width="33%" valign="top">
+\---
 
-**AI / DATA**
+\## 🎬 Movie Recommendation System
 
-![PyTorch](https://img.shields.io/badge/PyTorch-172D4D?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-172D4D?style=flat-square&logo=opencv&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-172D4D?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-172D4D?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-172D4D?style=flat-square&logo=numpy&logoColor=white)
+\*\*Hybrid movie recommendation engine\*\*
 
-</td>
-<td width="33%" valign="top">
+\*\*Tech:\*\* \`Python\` \`Machine Learning\`
 
-**BUILD / TOOLS**
+Combines:
 
-![Flask](https://img.shields.io/badge/Flask-172D4D?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-172D4D?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-172D4D?style=flat-square&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-172D4D?style=flat-square&logo=git&logoColor=white)
-![ROS2](https://img.shields.io/badge/ROS2-172D4D?style=flat-square&logo=ros&logoColor=white)
+\* 🎯 Content-based filtering
+\* 👥 Collaborative filtering
+\* 🔎 Similarity-based recommendations
 
-</td>
-</tr>
-</table>
+\---
 
-<sub>ALSO EXPLORING: YOLO · MediaPipe · Gradio · IoT · UAV / AMR · Prompt Engineering</sub>
+\## 🎓 CampusOS
 
----
+\*\*Student Life Management System\*\*
 
-## 05 / GITHUB ANALYTICS
+\*\*Tech:\*\* \`Python\` \`Streamlit\` \`SQLite\`
 
-<div align="center">
+A student-focused platform for managing:
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=malavikasanthikrishna06-coder&show_icons=true&hide_border=true&bg_color=101827&title_color=8DBBFF&icon_color=8DBBFF&text_color=EAF2FF&rank_icon=github" />
+\* 📊 Attendance
+\* 📚 Subjects
+\* 🗓️ Timetable
+\* 👤 Student profile
+\* 📈 Attendance predictions
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malavikasanthikrishna06-coder&layout=compact&hide_border=true&bg_color=101827&title_color=8DBBFF&text_color=EAF2FF" />
+\---
 
-<br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=malavikasanthikrishna06-coder&hide_border=true&background=101827&ring=8DBBFF&fire=8DBBFF&currStreakLabel=8DBBFF&sideLabels=EAF2FF&dates=8795AA" />
+\---
 
-</div>
+\---
 
----
 
-## 06 / ACTIVE DEVELOPMENT
 
-<table>
-<tr>
-<td width="33%" align="center">
+\---
 
-**LEARNING**
+\# 📜 Certifications & Learning
 
-Generative AI  
-LLM Engineering  
-Advanced ML
+\* ☁️ Microsoft Azure AI Fundamentals
+\* 📊 Deloitte Data Analytics Job Simulation
+\* 📈 Tata Data Visualization
+\* 💻 JP Morgan Software Engineering Job Simulation
+\* 🏢 Nestlé E-Learning
+\* 🤖 NPTEL Advanced Robotics
+\* 🧠 AI / ML training and project-based learning
 
-</td>
-<td width="33%" align="center">
+\---
 
-**BUILDING**
+\# 🎯 2026 Goals
 
-AI Applications  
-Computer Vision  
-Product Concepts
+\`\`\`text
+✓ Build production-ready AI/ML projects
+✓ Strengthen Computer Vision skills
+✓ Learn Generative AI & LLMs
+✓ Improve Data Structures & Algorithms
+✓ Explore MLOps & Cloud
+✓ Contribute to Open Source
+✓ Build a strong developer portfolio
+✓ Secure a software/AI internship
+\`\`\`
 
-</td>
-<td width="33%" align="center">
+\---
 
-**IMPROVING**
+\# 💡 My Development Philosophy
 
-Problem Solving  
-Software Design  
-Engineering Skills
+\> \*\*Learn → Build → Break → Debug → Improve → Repeat.\*\*
 
-</td>
-</tr>
-</table>
+I believe the best way to learn technology is to build things, experiment with ideas, and continuously improve.
 
----
+\---
 
-<div align="center">
+\# 🌐 Connect With Me
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=105&color=0:101827,100:172D4D&section=footer&text=IDEAS%20ARE%20ONLY%20THE%20BEGINNING.&fontSize=22&fontColor=EAF2FF" />
+\<div align="center">
 
-**DESIGN THE IDEA. ENGINEER THE POSSIBILITY. BUILD THE PRODUCT.**
+\<a href="[https://github.com/malavikasanthikrishna06-coder](https://github.com/malavikasanthikrishna06-coder)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-<sub>Thanks for visiting my corner of GitHub.</sub>
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
 
-</div>
-```
+\</div>
+
+\---
+
+\<div align="center">
+
+\### ⭐ Thanks for visiting my profile!
+
+\*\*Let's build something intelligent. 🤖\*\*
+
+\</div>
+this is my readme in github i want to change it to something new
