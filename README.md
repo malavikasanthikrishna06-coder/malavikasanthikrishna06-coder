@@ -1,255 +1,241 @@
-<div align="center">
+ <div align="center">
 
-# 👋 Hey, I'm Malavika S
+# MALAVIKA S.
 
-### AI & Machine Learning Engineer | Computer Vision | Python | Building Intelligent Systems
+### AI PRODUCT BUILDER · ENGINEERING STUDENT
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7F3ACE&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Student;Computer+Vision+Enthusiast;Python+Developer;Building+Real-World+AI+Projects;Always+Learning+%26+Creating" />
+**Turning ideas into intelligent applications.**
 
-<br>
+[![GitHub followers](https://img.shields.io/github/followers/malavikasanthikrishna06-coder?style=flat&color=8B5CF6&label=Followers)](https://github.com/malavikasanthikrishna06-coder)
+[![GitHub stars](https://img.shields.io/github/stars/malavikasanthikrishna06-coder?style=flat&color=8B5CF6&label=Stars)](https://github.com/malavikasanthikrishna06-coder)
+[![Profile Views](https://komarev.com/ghpvc/?username=malavikasanthikrishna06-coder&color=8B5CF6&style=flat&label=Profile+Views)](https://github.com/malavikasanthikrishna06-coder)
 
-<a href="https://github.com/malavikasanthikrishna06-coder">
-<img src="https://img.shields.io/github/followers/malavikasanthikrishna06-coder?label=Followers&style=for-the-badge" />
-</a>
-<a href="https://github.com/malavikasanthikrishna06-coder">
-<img src="https://img.shields.io/github/stars/malavikasanthikrishna06-coder?label=Stars&style=for-the-badge" />
-</a>
+[GitHub](https://github.com/malavikasanthikrishna06-coder) · [LinkedIn](https://www.linkedin.com/in/malavika-santhi-krishna-8b8343340/)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## `01` — About Me
 
-I'm a **3rd-year AI & Machine Learning engineering student** passionate about transforming ideas into practical intelligent applications.
+I'm Malavika, a third-year **Artificial Intelligence & Machine Learning engineering student** interested in building intelligent software products.
 
-My main interests are:
+I enjoy exploring how AI can be transformed from an idea into something practical — applications that solve problems, automate tasks and create meaningful experiences.
 
-* 🤖 Artificial Intelligence & Machine Learning
-* 👁️ Computer Vision
-* 🧠 Deep Learning
-* 🐍 Python Development
-* 🌐 Web Application Development
-* 📊 Data Analytics
-* ⚡ Generative AI & LLMs
-* 🤖 Robotics & Intelligent Systems
+My interests revolve around:
 
-I enjoy learning by **building projects that solve real-world problems** rather than just studying theory.
+- Artificial Intelligence & Machine Learning
+- Computer Vision & Deep Learning
+- Generative AI & LLM Applications
+- Python-based Application Development
+- Robotics & Intelligent Systems
+- Software and Product Development
 
----
-
-## 🚀 What I'm Currently Working On
-
-* 🔭 Building AI/ML and Computer Vision projects
-* 👁️ Exploring advanced object detection and tracking
-* 🤖 Learning Generative AI and LLM applications
-* 🌐 Developing full-stack applications with Python
-* 📚 Strengthening Data Structures & Algorithms
-* ☁️ Exploring cloud and MLOps concepts
-* 💡 Turning project ideas into deployable applications
+I believe in learning through experimentation, building projects and continuously improving the way things work.
 
 ---
 
-# 🛠️ Tech Stack
+## `02` — What I'm Building
 
-### 👩‍💻 Languages
+Currently exploring and developing across:
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,sql" />
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-</p>
-
-**Libraries & Frameworks**
-
-`Scikit-Learn` • `NumPy` • `Pandas` • `Matplotlib` • `MediaPipe` • `Ultralytics YOLO` • `PyTorch`
-
-### 🌐 Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=django,flask,streamlit" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
-
-### 🔧 Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino" />
-</p>
+| Focus | Direction |
+|---|---|
+| AI Engineering | Intelligent applications and ML systems |
+| Computer Vision | Object detection, tracking and image processing |
+| Generative AI | LLM-powered applications |
+| Software Development | Python, Django and Streamlit applications |
+| Engineering Fundamentals | Data Structures & Algorithms |
+| Product Development | Turning ideas into usable software |
 
 ---
 
-# 🌟 Featured Projects
+## `03` — Technical Stack
 
-## ✈️ Airport Runway Analytics System
+**Languages**
 
-**Real-time Computer Vision based runway monitoring system**
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript)
+![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3)
+![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=sqlite)
 
-**Tech:** `YOLOv8` `ByteTrack` `OpenCV` `Streamlit`
+**AI / Machine Learning / Computer Vision**
 
-* ✈️ Aircraft detection
-* 🎯 Multi-object tracking
-* 📊 Runway occupancy analytics
-* ⚡ Real-time video processing
-* 📈 Streamlit-based dashboard
+![PyTorch](https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-18181B?style=flat-square&logo=tensorflow)
+![OpenCV](https://img.shields.io/badge/OpenCV-18181B?style=flat-square&logo=opencv)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-18181B?style=flat-square&logo=scikitlearn)
+![Pandas](https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-18181B?style=flat-square)
 
----
+**Frameworks & Development**
 
-## ✋ AirScreen AI
+![Django](https://img.shields.io/badge/Django-18181B?style=flat-square&logo=django)
+![Flask](https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask)
+![Streamlit](https://img.shields.io/badge/Streamlit-18181B?style=flat-square&logo=streamlit)
+![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi)
 
-**Gesture-controlled virtual music interface**
+**Tools & Platforms**
 
-**Tech:** `Python` `OpenCV` `MediaPipe` `Machine Learning`
-
-Control music through hand gestures without physically touching the interface.
-
-**Recognized gestures include:**
-
-`Wave` • `Pinch` • `Fist` • `Palm` • `Point`
-
----
-
-## 🛒 ShopSphere
-
-**Django-based E-Commerce Platform**
-
-**Tech:** `Python` `Django` `SQLite` `HTML` `CSS` `JavaScript`
-
-Features include:
-
-* 🔐 User authentication
-* 🛍️ Product management
-* 🛒 Shopping cart
-* ⭐ Product reviews
-* 📱 Responsive interface
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-18181B?style=flat-square&logo=visualstudiocode)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux)
+![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite)
+![Arduino](https://img.shields.io/badge/Arduino-18181B?style=flat-square&logo=arduino)
 
 ---
 
-## 🪪 Student ID Card Detection
+## `04` — Selected Projects
 
-**Computer Vision based ID-card detection system**
+A collection of applications and experiments across AI, computer vision, deep learning and software engineering.
 
-**Tech:** `YOLOv8` `Roboflow` `Python`
+### 01. Airport Runway Analytics
 
-Built using a custom dataset for real-time object detection.
+**Computer Vision · Object Detection · Tracking**
 
----
+A runway monitoring and analytics project built around video-based object detection and tracking.
 
-## 🔢 MNIST Handwritten Digit Recognition
+- Aircraft detection using YOLOv8
+- Multi-object tracking with ByteTrack
+- Runway occupancy analytics
+- Video processing with OpenCV
+- Streamlit analytics dashboard
 
-**Deep Learning image classification project**
+`Python` `YOLOv8` `ByteTrack` `OpenCV` `Streamlit`
 
-**Tech:** `PyTorch` `CNN` `NumPy`
+### 02. AirScreen AI
 
-A Convolutional Neural Network trained to recognize handwritten digits.
+**Gesture Recognition · Interactive Applications**
 
-**Best test accuracy:** `99%+`
+A hand-gesture recognition project exploring touch-free interaction through computer vision.
 
----
+- Hand landmark detection
+- Custom gesture recognition
+- Wave, Pinch, Fist, Palm and Point gestures
+- Interactive gesture-controlled interface
 
-## 🎬 Movie Recommendation System
+`Python` `OpenCV` `MediaPipe` `Machine Learning`
 
-**Hybrid movie recommendation engine**
+### 03. ShopSphere
 
-**Tech:** `Python` `Machine Learning`
+**Full-Stack Web Development**
 
-Combines:
+A Django-based e-commerce application designed to bring essential online shopping functionality together.
 
-* 🎯 Content-based filtering
-* 👥 Collaborative filtering
-* 🔎 Similarity-based recommendations
+- User authentication
+- Product management
+- Shopping cart
+- Product reviews
+- Responsive user interface
 
----
+`Python` `Django` `SQLite` `HTML` `CSS` `JavaScript`
 
-## 🎓 CampusOS
+### 04. CampusOS
 
-**Student Life Management System**
+**Student Management · Data Analytics**
 
-**Tech:** `Python` `Streamlit` `SQLite`
+A student-focused application designed to organize academic information and simplify student life management.
 
-A student-focused platform for managing:
+- Attendance tracking
+- Subject management
+- Timetable management
+- Student profiles
+- Attendance prediction
 
-* 📊 Attendance
-* 📚 Subjects
-* 🗓️ Timetable
-* 👤 Student profile
-* 📈 Attendance predictions
+`Python` `Streamlit` `SQLite`
 
----
+### 05. MNIST Handwritten Digit Recognition
 
+**Deep Learning · Image Classification**
 
----
+A Convolutional Neural Network trained to classify handwritten digits using the MNIST dataset.
 
----
+- Image preprocessing
+- CNN architecture
+- Model training and evaluation
+- Achieved 98.50% final accuracy, with a recorded peak of 99.14%
 
+`Python` `PyTorch` `CNN` `NumPy`
 
+### 06. Student ID Card Detection
 
----
+**Custom Object Detection**
 
-# 📜 Certifications & Learning
+A computer vision experiment using a custom dataset to identify student ID cards.
 
-* ☁️ Microsoft Azure AI Fundamentals
-* 📊 Deloitte Data Analytics Job Simulation
-* 📈 Tata Data Visualization
-* 💻 JP Morgan Software Engineering Job Simulation
-* 🏢 Nestlé E-Learning
-* 🤖 NPTEL Advanced Robotics
-* 🧠 AI / ML training and project-based learning
+- Custom dataset preparation using Roboflow
+- YOLOv8 model training
+- Object detection and evaluation
 
----
+`Python` `YOLOv8` `Roboflow`
 
-# 🎯 2026 Goals
+### 07. LostLink
 
-```text
-✓ Build production-ready AI/ML projects
-✓ Strengthen Computer Vision skills
-✓ Learn Generative AI & LLMs
-✓ Improve Data Structures & Algorithms
-✓ Explore MLOps & Cloud
-✓ Contribute to Open Source
-✓ Build a strong developer portfolio
-✓ Secure a software/AI internship
-```
+**Problem-Solving · Web Application**
 
----
+A web application developed to support lost-and-found item management.
 
-# 💡 My Development Philosophy
-
-> **Learn → Build → Break → Debug → Improve → Repeat.**
-
-I believe the best way to learn technology is to build things, experiment with ideas, and continuously improve.
+`Python` `Flask` `SQLite`
 
 ---
 
-# 🌐 Connect With Me
+## `05` — Certifications & Learning
+
+- Microsoft Azure AI Fundamentals: Computer Vision
+- Deloitte Data Analytics Job Simulation
+- Tata Data Visualization Virtual Experience
+- JPMorgan Chase Software Engineering Virtual Experience
+- Nestlé Resilience E-Learning
+- Generative AI Literacy
+- Technical training and project-based learning
+
+---
+
+## `06` — GitHub Analytics
 
 <div align="center">
 
-<a href="https://github.com/malavikasanthikrishna06-coder">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=malavikasanthikrishna06-coder&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" height="165" />
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malavikasanthikrishna06-coder&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=malavikasanthikrishna06-coder&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" width="90%" />
 
 </div>
 
 ---
 
+## `07` — Current Direction
+
+My current engineering goals:
+
+- Build more complete and deployable AI products.
+- Develop stronger Computer Vision and Deep Learning skills.
+- Explore Generative AI and LLM application development.
+- Improve problem-solving and Data Structures & Algorithms.
+- Learn cloud deployment and MLOps fundamentals.
+- Build a portfolio of meaningful engineering projects.
+
+---
+
+## `08` — Let's Connect
+
+I'm interested in technology, creative problem-solving, AI applications and opportunities to collaborate on meaningful projects.
+
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malavikasanthikrishna06-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/malavika-santhi-krishna-8b8343340/)
 
-**Let's build something intelligent. 🤖**
+<br/>
+
+**Build with curiosity. Engineer with purpose.**
+
+<sub>Thanks for visiting my profile.</sub>
 
 </div>
